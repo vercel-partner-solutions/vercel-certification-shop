@@ -6,7 +6,7 @@
  * route handler in `app/api/chat/route.ts` and the `useChat` call in
  * `components/agent-chat.tsx` will both import from this file.
  *
- * Workshop docs: https://agent-foundations-certification.vercel.app/docs/chat-agent
+ * Workshop docs: https://ship-sf-agent-foundations-docs.vercel.app/docs/chat-agent
  */
 
 export {};
