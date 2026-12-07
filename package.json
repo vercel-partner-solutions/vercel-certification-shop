@@ -2,11 +2,13 @@
   "name": "ship-it-shop",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "pnpm": ">=11"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
-    "lint": "eslint ."
+    "start": "next start"
   },
   "dependencies": {
     "@ai-sdk/react": "^4.0.196",

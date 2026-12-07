@@ -2,3 +2,13 @@ allowBuilds:
   '@swc/core': false
   cbor-extract: false
   esbuild: false
+
+# Scoped overrides for vulnerable transitive dependencies pinned by latest
+# upstream releases. Remove each override once upstream updates:
+# - zod@<4.6.6 (GHSA-mrhx-c7xc-m3w5): @vercel/sandbox -> @vercel/oidc@4.0.0 -> @vercel/cli-config@0.3.1,
+#   and workflow -> @workflow/cli -> @vercel/cli-auth@0.0.1
+# - minimatch@>=7.0.0 <=11.0.7 (GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4):
+#   workflow -> @workflow/cli -> @oclif/core@4.11.4, and @workflow/world-vercel -> @vercel/queue@0.11.1
+overrides:
+  'zod@<4.6.6': '^4.6.7'
+  'minimatch@>=7.0.0 <=11.0.7': '^11.0.8'

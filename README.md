@@ -49,7 +49,6 @@ The storefront only needs `BYPASS_SECRET` to run. The `STORE_BUSINESS_AGENT_*` v
 | `pnpm dev` | Start the dev server on http://localhost:3000 |
 | `pnpm build` | Production build |
 | `pnpm start` | Serve the production build |
-| `pnpm lint` | Wired to `eslint .`, but ESLint is not installed yet — this fails until a linter is added |
 
 There is no test framework configured.
 
