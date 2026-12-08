@@ -8,7 +8,7 @@
  * at `sendMessage`, and render each message's `parts` inside
  * `<ConversationContent>`.
  *
- * Workshop docs: https://ship-sf-agent-foundations-docs.vercel.app/docs/admin-setup
+ * Workshop docs: https://jpmc-docs.vercel.app/docs/admin-setup
  */
 import { useState } from "react";
 import {

@@ -6,7 +6,7 @@
  * `createUIMessageStreamResponse` from `ai`. The chat panel in
  * `components/admin-agent-chat.tsx` posts here once you wire it up with `useChat`.
  *
- * Workshop docs: https://ship-sf-agent-foundations-docs.vercel.app/docs/admin-setup
+ * Workshop docs: https://jpmc-docs.vercel.app/docs/admin-setup
  */
 
 export const POST = async () =>

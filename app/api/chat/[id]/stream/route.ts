@@ -3,7 +3,7 @@
  *
  * During the workshop you will wire this up in the Workflows chapter.
  *
- * Workshop docs: https://ship-sf-agent-foundations-docs.vercel.app/docs/workflow
+ * Workshop docs: https://jpmc-docs.vercel.app/docs/workflow
  */
 
 export const POST = async () =>

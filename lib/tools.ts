@@ -5,7 +5,7 @@
  * will choose to run depending on the question or request that is made
  * to them.
  *
- * Workshop docs: https://ship-sf-agent-foundations-docs.vercel.app/docs/tools
+ * Workshop docs: https://jpmc-docs.vercel.app/docs/tools
  */
 
 export {};

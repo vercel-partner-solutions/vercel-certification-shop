@@ -6,7 +6,7 @@
  * `components/agent-chat.tsx` posts here once you swap its placeholder
  * `useState` for `useChat`.
  *
- * Workshop docs: https://ship-sf-agent-foundations-docs.vercel.app/docs/chat-agent
+ * Workshop docs: https://jpmc-docs.vercel.app/docs/chat-agent
  */
 
 export const POST = async () =>
